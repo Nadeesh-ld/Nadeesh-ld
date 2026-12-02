@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%" height="250">
+  <defs>
+    <!-- Flowing Neon Border Gradient -->
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF">
+        <animate attributeName="stop-color" values="#00F7FF;#8A2BE2;#FF007F;#00F7FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#8A2BE2">
+        <animate attributeName="stop-color" values="#8A2BE2;#FF007F;#00F7FF;#8A2BE2" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#FF007F">
+        <animate attributeName="stop-color" values="#FF007F;#00F7FF;#8A2BE2;#FF007F" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Text Gradient -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF">
+        <animate attributeName="stop-color" values="#00F7FF;#7C3AED;#00F7FF" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#C084FC">
+        <animate attributeName="stop-color" values="#C084FC;#00F7FF;#C084FC" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Aurora Orbs -->
+    <radialGradient id="auroraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auroraPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8A2BE2" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="auroraPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF007F" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF007F" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Cyber Grid + Subtle CRT Scanlines -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00F7FF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-opacity="0.18" stroke-width="1" />
+    </pattern>
+
+    <!-- Neon Glow Filter -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Card Clip -->
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1192" height="242" rx="18" ry="18" />
+    </clipPath>
+
+    <!-- Typewriter Reveal Clip -->
+    <clipPath id="typeClip">
+      <rect x="275" y="148" width="0" height="32">
+        <animate attributeName="width" values="0;650;650;0" keyTimes="0;0.45;0.88;1" dur="7s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes scanBeam {
+      0% { transform: translateX(-320px); }
+      100% { transform: translateX(1240px); }
+    }
+    @keyframes auroraDrift1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(70px, 25px) scale(1.12); }
+    }
+    @keyframes auroraDrift2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-75px, -20px) scale(1.1); }
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(14px); opacity: 0; }
+      25% { opacity: 0.55; }
+      75% { opacity: 0.45; }
+      100% { transform: translateY(-22px); opacity: 0; }
+    }
+    @keyframes rainFall {
+      0% { transform: translateY(-90px); opacity: 0; }
+      20% { opacity: 0.25; }
+      80% { opacity: 0.2; }
+      100% { transform: translateY(110px); opacity: 0; }
+    }
+    @keyframes glitchCyan {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(-4px, -1px); opacity: 0.8; }
+      92% { transform: translate(3px, 1px); opacity: 0.6; }
+      94% { transform: translate(-2px, 0); opacity: 0.7; }
+      96% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes glitchPink {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(4px, 1px); opacity: 0.8; }
+      92% { transform: translate(-3px, -1px); opacity: 0.6; }
+      94% { transform: translate(2px, 0); opacity: 0.7; }
+      96% { transform: translate(0, 0); opacity: 0; }
+    }
+    @keyframes radarPing {
+      0% { r: 4; opacity: 0.9; }
+      100% { r: 12; opacity: 0; }
+    }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    .cursor { animation: blink 0.9s step-end infinite; }
+    .scan-beam { animation: scanBeam 4.5s linear infinite; }
+    .aurora-1 { animation: auroraDrift1 9s ease-in-out infinite; }
+    .aurora-2 { animation: auroraDrift2 11s ease-in-out infinite; }
+    .float-1 { animation: floatUp 6s ease-in-out infinite; }
+    .float-2 { animation: floatUp 8s ease-in-out infinite 1.5s; }
+    .float-3 { animation: floatUp 7s ease-in-out infinite 3s; }
+    .float-4 { animation: floatUp 9s ease-in-out infinite 2s; }
+    .rain-1 { animation: rainFall 5.5s linear infinite; }
+    .rain-2 { animation: rainFall 6.8s linear infinite 1.8s; }
+    .rain-3 { animation: rainFall 6.1s linear infinite 0.9s; }
+    .rain-4 { animation: rainFall 7.2s linear infinite 2.6s; }
+    .glitch-c { animation: glitchCyan 5s infinite; }
+    .glitch-p { animation: glitchPink 5s infinite; }
+    .radar { animation: radarPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .eq { transform-origin: center bottom; transform-box: fill-box; }
+    .eq-1 { animation: eqBar 1.1s ease-in-out infinite; }
+    .eq-2 { animation: eqBar 0.9s ease-in-out infinite 0.2s; }
+    .eq-3 { animation: eqBar 1.3s ease-in-out infinite 0.4s; }
+    .eq-4 { animation: eqBar 0.85s ease-in-out infinite 0.1s; }
+    .eq-5 { animation: eqBar 1.2s ease-in-out infinite 0.35s; }
+  </style>
+
+  <!-- Card Body -->
+  <g clip-path="url(#cardClip)">
+    <!-- Base Dark Background -->
+    <rect x="4" y="4" width="1192" height="242" fill="#090D1A" />
+
+    <!-- Drifting Aurora Blobs -->
+    <circle cx="240" cy="110" r="240" fill="url(#auroraCyan)" class="aurora-1" />
+    <circle cx="960" cy="145" r="260" fill="url(#auroraPurple)" class="aurora-2" />
+    <circle cx="600" cy="220" r="200" fill="url(#auroraPink)" class="aurora-1" />
+
+    <!-- Cyber Grid & Subtle CRT Scanlines -->
+    <rect x="4" y="4" width="1192" height="242" fill="url(#grid)" />
+    <rect x="4" y="4" width="1192" height="242" fill="url(#scanlines)" />
+
+    <!-- Faint Matrix Code Rain (Edges) -->
+    <g font-family="Consolas, monospace" font-size="13" fill="#00F7FF">
+      <text x="58" y="110" class="rain-1">0 1 { } ; 1 0</text>
+      <text x="125" y="130" class="rain-2" fill="#8A2BE2">1 0 &lt;/&gt; 0 1</text>
+      <text x="1040" y="115" class="rain-3">1 0 ( ) ; 0 1</text>
+      <text x="1115" y="135" class="rain-4" fill="#8A2BE2">0 1 { } 1 0</text>
+    </g>
+
+    <!-- Floating Code Symbols & Glowing Particles -->
+    <g font-family="Consolas, monospace" font-size="16" font-weight="700">
+      <text x="180" y="100" fill="#00F7FF" class="float-1">{ }</text>
+      <text x="1005" y="96" fill="#C084FC" class="float-2">&lt;/&gt;</text>
+      <text x="235" y="195" fill="#8A2BE2" class="float-3">();</text>
+      <text x="945" y="195" fill="#00F7FF" class="float-4">Java</text>
+      <circle cx="320" cy="88" r="2.5" fill="#00F7FF" class="float-2" />
+      <circle cx="885" cy="90" r="2.5" fill="#FF007F" class="float-1" />
+      <circle cx="155" cy="168" r="2" fill="#C084FC" class="float-4" />
+      <circle cx="1055" cy="175" r="2" fill="#00F7FF" class="float-3" />
+    </g>
+
+    <!-- Frosted Terminal Header Bar -->
+    <rect x="4" y="4" width="1192" height="38" fill="#0F172A" fill-opacity="0.88" />
+    <line x1="4" y1="42" x2="1196" y2="42" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" />
+
+    <!-- macOS Window Dots -->
+    <circle cx="28" cy="23" r="6" fill="#FF5F56" />
+    <circle cx="48" cy="23" r="6" fill="#FFBD2E" />
+    <circle cx="68" cy="23" r="6" fill="#27C93F" />
+
+    <!-- Terminal Title -->
+    <text x="600" y="28" text-anchor="middle" fill="#94A3B8" font-family="Consolas, 'Fira Code', monospace" font-size="13" letter-spacing="1.2">
+      ~/workspace — java · spring-boot · kotlin · web
+    </text>
+
+    <!-- Pulsing Online Status Pill (Top-Right) -->
+    <g>
+      <rect x="1028" y="11" width="150" height="24" rx="12" fill="#0B1325" stroke="#00F7FF" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="1044" cy="23" r="4" fill="#22C55E" class="radar" />
+      <circle cx="1044" cy="23" r="4" fill="#22C55E" />
+      <text x="1056" y="27" fill="#E2E8F0" font-family="Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">
+        READY TO BUILD
+      </text>
+    </g>
+
+    <!-- Moving Neon Scan Beam -->
+    <rect x="0" y="41" width="280" height="2.5" fill="url(#flowGrad)" opacity="0.95" class="scan-beam" />
+
+    <!-- Main Glitching Neon Headline -->
+    <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="8" text-anchor="middle">
+      <text x="600" y="122" fill="#00F7FF" class="glitch-c">&lt;/&gt;  CODE • BUILD • LEARN</text>
+      <text x="600" y="122" fill="#FF007F" class="glitch-p">&lt;/&gt;  CODE • BUILD • LEARN</text>
+      <text x="600" y="122" fill="url(#textGrad)" filter="url(#neonGlow)">&lt;/&gt;  CODE • BUILD • LEARN</text>
+    </g>
+
+    <!-- Live Typing Terminal Line -->
+    <g clip-path="url(#typeClip)">
+      <text x="600" y="170" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, 'Fira Code', monospace" font-size="17" letter-spacing="0.5">
+        <tspan fill="#00F7FF" font-weight="700">$</tspan> crafting scalable Java &amp; modern web applications<tspan fill="#00F7FF" class="cursor">_</tspan>
+      </text>
+    </g>
+
+    <!-- Animated Soundwave / Equalizer Bars (Bottom Center) -->
+    <g transform="translate(520, 204)" opacity="0.85">
+      <rect x="0" y="0" width="5" height="22" rx="2.5" fill="#00F7FF" class="eq eq-1" />
+      <rect x="12" y="0" width="5" height="22" rx="2.5" fill="#2DD4BF" class="eq eq-2" />
+      <rect x="24" y="0" width="5" height="22" rx="2.5" fill="#38BDF8" class="eq eq-3" />
+      <rect x="36" y="0" width="5" height="22" rx="2.5" fill="#6366F1" class="eq eq-4" />
+      <rect x="48" y="0" width="5" height="22" rx="2.5" fill="#8A2BE2" class="eq eq-5" />
+      <rect x="60" y="0" width="5" height="22" rx="2.5" fill="#A855F7" class="eq eq-2" />
+      <rect x="72" y="0" width="5" height="22" rx="2.5" fill="#D946EF" class="eq eq-1" />
+      <rect x="84" y="0" width="5" height="22" rx="2.5" fill="#FF007F" class="eq eq-4" />
+      <rect x="96" y="0" width="5" height="22" rx="2.5" fill="#D946EF" class="eq eq-3" />
+      <rect x="108" y="0" width="5" height="22" rx="2.5" fill="#8A2BE2" class="eq eq-5" />
+      <rect x="120" y="0" width="5" height="22" rx="2.5" fill="#6366F1" class="eq eq-2" />
+      <rect x="132" y="0" width="5" height="22" rx="2.5" fill="#38BDF8" class="eq eq-1" />
+      <rect x="144" y="0" width="5" height="22" rx="2.5" fill="#00F7FF" class="eq eq-4" />
+    </g>
+  </g>
+
+  <!-- Flowing Neon Gradient Border -->
+  <rect x="4" y="4" width="1192" height="242" rx="18" ry="18" fill="none" stroke="url(#flowGrad)" stroke-width="2.5" />
+</svg>

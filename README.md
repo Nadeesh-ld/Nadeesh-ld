@@ -1,15 +1,36 @@
-<!-- Animated Header -->
+<!-- Custom Animated Terminal Header -->
+<p align="center">
+  <img src="./assets/header.svg" alt="Code Build Learn Header" width="100%" />
+</p>
 
+<!-- Animated Typing Intro -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Nadeesh;Wellcome+To+my+profile" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Nadeesh;Welcome+To+My+Profile" alt="Typing SVG" />
 </h1>
 
-
-
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Java+Developer;Web+Application+Builder;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=520&lines=Java+Developer;Web+Application+Builder;Always+Learning+New+Things" alt="Role Typing SVG" />
 </p>
+
+<!-- Profile Views Badge -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nadeesh-ld&label=PROFILE%20VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" />
+
+## 👨‍💻 About Me
+
+```java
+public class Nadeesh {
+    String role = "Java & Web Application Developer";
+    String[] currentlyLearning = {"Spring Boot", "Java", "Kotlin", "JavaScript"};
+    String focus = "Building scalable web apps & backend systems";
+    String mindset = "Always learning new things 🚀";
+}
+```
+
+<img src="./assets/divider.svg" width="100%" />
 
 <div align="center">
   <h3>🏆 GitFut Scouting Card</h3>
@@ -18,91 +39,106 @@
   </a>
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-✨ **Library Help Desk web**  
-📌 Java-based management system for handling library support operations  
+| Project | Description | Tech Focus |
+| :--- | :--- | :--- |
+| ✨ **Library Help Desk Web** | Java-based management system for handling library support operations | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Web](https://img.shields.io/badge/Web-00F7FF?style=flat-square) |
+| ✨ **Property Selling Web Application** | Web platform for property listing, browsing, and selling | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| ✨ **Restaurant Management System** | Web platform for managing restaurant orders and operations | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) |
 
-✨ **Property Selling Web Application**  
-📌 Web platform for property listing and selling  
+> 💡 *Tip: Replace each project title above with `[Project Name](https://github.com/Nadeesh-ld/your-repo)` once your repos are public.*
 
-✨ **Restaurant managment system Web Application**  
-📌 Web platform for resturant system
-
----
+<img src="./assets/divider.svg" width="100%" />
 
 ## 📚 Currently Learning
 
-- Spring Boot  
-- Java  
-- Kotlin
-- javaScript 
+<p align="center">
+  <img src="./assets/status-banner.svg" alt="Currently Building & Learning" width="95%" />
+</p>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🛠️ Tech Stack
 
-<p align="center">
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,python,kotlin,git,github,vscode" />
+**Languages**  
+<img src="https://skillicons.dev/icons?i=java,kotlin,js,python,html,css" alt="Languages" />
 
-</p>
+**Frameworks & Tools**  
+<img src="https://skillicons.dev/icons?i=spring,git,github,vscode" alt="Frameworks and Tools" />
 
----
+</div>
 
-## 📊 GitHub Stats
-<!--<div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Nadeesh-ld&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged&v=1" alt="GitHub Stats" />-->
+<img src="./assets/divider.svg" width="100%" />
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Nadeesh-ld&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged&v=1" alt="GitHub Stats" />
   <img height="180em" src="https://streak-stats.demolab.com/?user=Nadeesh-ld&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TharushaAkash/TharushaAkash/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TharushaAkash/TharushaAkash/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/TharushaAkash/TharushaAkash/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</div>
-
-
-
----
-## 💻 Most Used Languages
+<br/>
 
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nadeesh-ld&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&v=1" alt="Top Languages" />
 </div>
 
----
+<br/>
+
+<!-- Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nadeesh-ld&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
+</div>
+
+<br/>
+
+<!-- Contribution Snake (generated by .github/workflows/snake.yml) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nadeesh-ld/Nadeesh-ld/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nadeesh-ld/Nadeesh-ld/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Nadeesh-ld/Nadeesh-ld/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<!-- Collapsible Trophies Section -->
+<details align="center">
+  <summary><b>🏅 Click to view GitHub Trophies</b></summary>
+  <br/>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Nadeesh-ld&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
+  </a>
+</details>
+
+<img src="./assets/divider.svg" width="100%" />
+
+## 💡 Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
   </a>
   <a href="mailto:your-email@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
   </a>
 </p>
-
----
-
-## 👀 Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nadeesh-ld&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
----
-
-
-
----
 
 <!-- Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer" width="100%" />
 </p>

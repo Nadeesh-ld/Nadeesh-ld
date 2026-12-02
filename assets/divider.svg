@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="100%" height="12">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00F7FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#8A2BE2" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#FF007F" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FF007F" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes slidePulse {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1220px); }
+    }
+    .pulse { animation: slidePulse 3.5s ease-in-out infinite; }
+  </style>
+
+  <rect x="0" y="5" width="1200" height="2" rx="1" fill="url(#divGrad)" />
+  <rect x="0" y="4.5" width="180" height="3" rx="1.5" fill="url(#pulseGrad)" class="pulse" />
+</svg>
