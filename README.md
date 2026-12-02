@@ -50,8 +50,6 @@ public class Nadeesh {
 | ✨ **Restaurant Management System** | Web platform for managing restaurant orders and operations | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 | ✨ **Finance Tracker Web App** | Web-based platform for managing income, expenses, budgets, savings, and financial goals with dashboards and reports | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
-> 💡 *Tip: Replace each project title above with `[Project Name](https://github.com/Nadeesh-ld/your-repo)` once your repos are public.*
-
 <img src="./assets/divider.svg" width="100%" />
 
 ## 📚 Currently Learning
