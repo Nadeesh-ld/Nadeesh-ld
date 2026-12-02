@@ -48,6 +48,7 @@ public class Nadeesh {
 | ✨ **Library Help Desk Web** | Java-based management system for handling library support operations | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Web](https://img.shields.io/badge/Web-00F7FF?style=flat-square) |
 | ✨ **Property Selling Web Application** | Web platform for property listing, browsing, and selling | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Web](https://img.shields.io/badge/Web-00F7FF?style=flat-square) |
 | ✨ **Restaurant Management System** | Web platform for managing restaurant orders and operations | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| ✨ **Finance Tracker Web App** | Web-based platform for managing income, expenses, budgets, savings, and financial goals with dashboards and reports | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 > 💡 *Tip: Replace each project title above with `[Project Name](https://github.com/Nadeesh-ld/your-repo)` once your repos are public.*
 
