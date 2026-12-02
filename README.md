@@ -46,8 +46,8 @@ public class Nadeesh {
 | Project | Description | Tech Focus |
 | :--- | :--- | :--- |
 | ✨ **Library Help Desk Web** | Java-based management system for handling library support operations | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Web](https://img.shields.io/badge/Web-00F7FF?style=flat-square) |
-| ✨ **Property Selling Web Application** | Web platform for property listing, browsing, and selling | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| ✨ **Restaurant Management System** | Web platform for managing restaurant orders and operations | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) |
+| ✨ **Property Selling Web Application** | Web platform for property listing, browsing, and selling | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Web](https://img.shields.io/badge/Web-00F7FF?style=flat-square) |
+| ✨ **Restaurant Management System** | Web platform for managing restaurant orders and operations | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
 
 > 💡 *Tip: Replace each project title above with `[Project Name](https://github.com/Nadeesh-ld/your-repo)` once your repos are public.*
 
@@ -68,8 +68,8 @@ public class Nadeesh {
 **Languages**  
 <img src="https://skillicons.dev/icons?i=java,kotlin,js,python,html,css" alt="Languages" />
 
-**Frameworks & Tools**  
-<img src="https://skillicons.dev/icons?i=spring,git,github,vscode" alt="Frameworks and Tools" />
+**Frameworks, Databases & Tools**  
+<img src="https://skillicons.dev/icons?i=spring,mongodb,git,github,vscode" alt="Frameworks, Databases and Tools" />
 
 </div>
 
