@@ -77,8 +77,7 @@ public class Nadeesh {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Nadeesh-ld&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged&v=1" alt="GitHub Stats" />
-  <img height="180em" src="https://streak-stats.demolab.com/?user=Nadeesh-ld&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
+  <img height="180em" src="https://streak-stats.demolab.com/?user=Nadeesh-ld&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true&v=1" alt="Total Contributions" />
 </div>
 
 <br/>
